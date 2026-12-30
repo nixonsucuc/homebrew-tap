@@ -1,6 +1,6 @@
 cask "doc2md" do
-  version "1.0.0"
-  sha256 "0ccc5ee26d135de3a5cd786a290b5af15fa7d665dd0b66b6ce3b948fb60c7337"
+  version "1.0.1"
+  sha256 "19a211ec3568232e1b5d67f617d04170ed75dee185417a8ac1a662e6eea72a89"
 
   url "https://github.com/nixonsucuc/doc2md/releases/download/v#{version}/doc2md-#{version}.dmg"
   name "doc2md"
